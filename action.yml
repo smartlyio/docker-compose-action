@@ -59,6 +59,6 @@ outputs:
     description: "The docker ID of the service container run."
 
 runs:
-  using: 'node24'
+  using: 'node26'
   main: 'dist/index.js'
   post: 'dist/index.js'
